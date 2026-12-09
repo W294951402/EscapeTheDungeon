@@ -1,0 +1,18 @@
+# Unreal generated output and local IDE files
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.sln
+*.suo
+*.user
+*.pdb
+.diversion/
+Content/Developers/
+*.zip
+*.mp4
+
+# Generated build-order logs can contain local source paths
+*.log
+Build/Windows/FileOpenOrder/

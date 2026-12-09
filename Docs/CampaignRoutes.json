@@ -1,0 +1,789 @@
+{
+  "version": 1,
+  "maps": [
+    {
+      "map": "/Game/Maps/Dungeon_Blockout",
+      "room_centers": [
+        [
+          0,
+          0
+        ],
+        [
+          1820,
+          0
+        ],
+        [
+          3840,
+          0
+        ],
+        [
+          0,
+          -1250
+        ],
+        [
+          1820,
+          1550
+        ]
+      ],
+      "room_count": 5,
+      "enemy_count": 3,
+      "nav_bounds": {
+        "min": [
+          -700.0,
+          -1750.0,
+          -200
+        ],
+        "max": [
+          4740.0,
+          2050.0,
+          400
+        ]
+      },
+      "labels": {
+        "key": "BP_Key",
+        "door1": "BP_Door",
+        "lever": "BP_Lever",
+        "door2": "BP_Door2",
+        "pressure_gate": "PressureGate_Exit",
+        "exit": "BP_ExitGate"
+      },
+      "spawn": [
+        -250,
+        0,
+        100
+      ],
+      "waypoints": [
+        {
+          "objective": "walk",
+          "position": [
+            0,
+            -300,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            0,
+            -650,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            0,
+            -1050,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "key",
+          "position": [
+            0,
+            -1330,
+            90
+          ],
+          "interact": true
+        },
+        {
+          "objective": "walk",
+          "position": [
+            0,
+            -1050,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            0,
+            -650,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            0,
+            -250,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "door1",
+          "position": [
+            730,
+            0,
+            90
+          ],
+          "interact": true
+        },
+        {
+          "objective": "walk",
+          "position": [
+            1150,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            1820,
+            350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            1820,
+            850,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            1820,
+            1350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "lever",
+          "position": [
+            1820,
+            1630,
+            90
+          ],
+          "interact": true
+        },
+        {
+          "objective": "walk",
+          "position": [
+            1820,
+            1350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            1820,
+            850,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            1820,
+            350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "door2",
+          "position": [
+            2410,
+            0,
+            90
+          ],
+          "interact": true
+        },
+        {
+          "objective": "walk",
+          "position": [
+            3150,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "pressure_plate",
+          "position": [
+            3470,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "pressure_gate",
+          "position": [
+            3650,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            3900,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "exit",
+          "position": [
+            4210,
+            0,
+            90
+          ],
+          "interact": true
+        }
+      ],
+      "room_labels": [
+        "Entrance_Floor",
+        "Puzzle_Floor",
+        "ExitChamber_Floor",
+        "Campaign_KeyChamber_Floor",
+        "Campaign_LeverChamber_Floor"
+      ],
+      "enemy_labels": [
+        "Enemy_PuzzlePatrol",
+        "Campaign_KeyGuard",
+        "Campaign_LeverGuard"
+      ],
+      "tags": {
+        "generated": "CampaignGenerated",
+        "room": "CampaignRoom",
+        "enemy": "CampaignEnemy"
+      }
+    },
+    {
+      "map": "/Game/Maps/Dungeon_Depths",
+      "room_centers": [
+        [
+          0,
+          0
+        ],
+        [
+          1700,
+          0
+        ],
+        [
+          3400,
+          0
+        ],
+        [
+          3400,
+          1350
+        ],
+        [
+          1700,
+          1350
+        ],
+        [
+          0,
+          1350
+        ]
+      ],
+      "room_count": 6,
+      "enemy_count": 5,
+      "nav_bounds": {
+        "min": [
+          -700.0,
+          -550.0,
+          -200
+        ],
+        "max": [
+          4100.0,
+          1900.0,
+          400
+        ]
+      },
+      "spawn": [
+        -350,
+        0,
+        100
+      ],
+      "labels": {
+        "key": "Campaign_Key",
+        "door1": "Campaign_Door1",
+        "lever": "Campaign_Lever",
+        "door2": "Campaign_Door2",
+        "pressure_gate": "Campaign_PressureGate",
+        "exit": "Campaign_Exit"
+      },
+      "waypoints": [
+        {
+          "objective": "walk",
+          "position": [
+            0,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "key",
+          "position": [
+            250,
+            -250,
+            90
+          ],
+          "interact": true
+        },
+        {
+          "objective": "walk",
+          "position": [
+            350,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "door1",
+          "position": [
+            750,
+            0,
+            90
+          ],
+          "interact": true
+        },
+        {
+          "objective": "walk",
+          "position": [
+            1400,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            2200,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            3000,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "lever",
+          "position": [
+            3650,
+            -250,
+            90
+          ],
+          "interact": true
+        },
+        {
+          "objective": "walk",
+          "position": [
+            3400,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "pressure_plate",
+          "position": [
+            3400,
+            495,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "pressure_gate",
+          "position": [
+            3400,
+            675,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            3400,
+            1050,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            3200,
+            1350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "door2",
+          "position": [
+            2650,
+            1350,
+            90
+          ],
+          "interact": true
+        },
+        {
+          "objective": "walk",
+          "position": [
+            2200,
+            1350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            1700,
+            1350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            900,
+            1350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            0,
+            1350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "exit",
+          "position": [
+            -250,
+            1350,
+            90
+          ],
+          "interact": true
+        }
+      ],
+      "room_labels": [
+        "Campaign_Room01_Floor",
+        "Campaign_Room02_Floor",
+        "Campaign_Room03_Floor",
+        "Campaign_Room04_Floor",
+        "Campaign_Room05_Floor",
+        "Campaign_Room06_Floor"
+      ],
+      "enemy_labels": [
+        "Campaign_Guard02",
+        "Campaign_Guard03",
+        "Campaign_Guard04",
+        "Campaign_Guard05",
+        "Campaign_Guard06"
+      ],
+      "tags": {
+        "generated": "CampaignGenerated",
+        "room": "CampaignRoom",
+        "enemy": "CampaignEnemy"
+      }
+    },
+    {
+      "map": "/Game/Maps/Dungeon_Keep",
+      "room_centers": [
+        [
+          0,
+          0
+        ],
+        [
+          1700,
+          0
+        ],
+        [
+          3400,
+          0
+        ],
+        [
+          3400,
+          1350
+        ],
+        [
+          1700,
+          1350
+        ],
+        [
+          0,
+          1350
+        ],
+        [
+          0,
+          2700
+        ]
+      ],
+      "room_count": 7,
+      "enemy_count": 7,
+      "nav_bounds": {
+        "min": [
+          -700.0,
+          -550.0,
+          -200
+        ],
+        "max": [
+          4100.0,
+          3250.0,
+          400
+        ]
+      },
+      "spawn": [
+        -350,
+        0,
+        100
+      ],
+      "labels": {
+        "key": "Campaign_Key",
+        "door1": "Campaign_Door1",
+        "lever": "Campaign_Lever",
+        "door2": "Campaign_Door2",
+        "pressure_gate": "Campaign_PressureGate",
+        "exit": "Campaign_Exit"
+      },
+      "waypoints": [
+        {
+          "objective": "walk",
+          "position": [
+            0,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "key",
+          "position": [
+            250,
+            -250,
+            90
+          ],
+          "interact": true
+        },
+        {
+          "objective": "walk",
+          "position": [
+            350,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "door1",
+          "position": [
+            750,
+            0,
+            90
+          ],
+          "interact": true
+        },
+        {
+          "objective": "walk",
+          "position": [
+            1400,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            2200,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            3000,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "lever",
+          "position": [
+            3650,
+            -250,
+            90
+          ],
+          "interact": true
+        },
+        {
+          "objective": "walk",
+          "position": [
+            3400,
+            0,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "pressure_plate",
+          "position": [
+            3400,
+            495,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "pressure_gate",
+          "position": [
+            3400,
+            675,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            3400,
+            1050,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            3200,
+            1350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "door2",
+          "position": [
+            2650,
+            1350,
+            90
+          ],
+          "interact": true
+        },
+        {
+          "objective": "walk",
+          "position": [
+            2200,
+            1350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            1700,
+            1350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            900,
+            1350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            0,
+            1350,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "walk",
+          "position": [
+            0,
+            2700,
+            90
+          ],
+          "interact": false
+        },
+        {
+          "objective": "exit",
+          "position": [
+            -250,
+            2700,
+            90
+          ],
+          "interact": true
+        }
+      ],
+      "room_labels": [
+        "Campaign_Room01_Floor",
+        "Campaign_Room02_Floor",
+        "Campaign_Room03_Floor",
+        "Campaign_Room04_Floor",
+        "Campaign_Room05_Floor",
+        "Campaign_Room06_Floor",
+        "Campaign_Room07_Floor"
+      ],
+      "enemy_labels": [
+        "Campaign_Guard01",
+        "Campaign_Guard02",
+        "Campaign_Guard03",
+        "Campaign_Guard04",
+        "Campaign_Guard05",
+        "Campaign_Guard06",
+        "Campaign_Guard07"
+      ],
+      "tags": {
+        "generated": "CampaignGenerated",
+        "room": "CampaignRoom",
+        "enemy": "CampaignEnemy"
+      }
+    }
+  ],
+  "route_notes": "Waypoints use player capsule Z=90. Interact at flagged points using E; gates require walking across the plate first. Guard combat is a separate traversal concern. Counts and links were checked after save/reload; runtime navigation and physical traversal require the game's automation tests."
+}
