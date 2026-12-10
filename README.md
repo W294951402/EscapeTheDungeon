@@ -12,7 +12,21 @@ Required engine version for editing/building: Unreal Engine 5.7.4. The packaged 
 
 This final integration builds on team main at dv.commit.39. The team changed the original third-person camera design to top-down Paper2D; this release keeps the existing perspective, dungeon, UI and interaction Blueprints.
 
-## Running the game
+## Playing the game (no Unreal needed)
+1. Download `EscapeTheDungeon-Windows.zip` from the GitHub release.
+2. Unzip it and double-click `EscapeTheDungeon\EscapeTheDungeon.exe`.
+
+If Windows reports a missing DLL (such as `VCRUNTIME140.dll`), run `Engine\Extras\Redist\en-us\vc_redist.x64.exe` in the game folder once.
+
+## Building the playable zip
+Needs UE 5.7.4 and an up-to-date Visual Studio 2022 (17.14 or newer, so it has MSVC 14.44) with the components in `.vsconfig` (Visual Studio Installer > More > Import configuration). Older compilers can still open the project in the Editor, but packaging fails with `unresolved external symbol __std_mismatch_4`.
+1. Close the Unreal Editor.
+2. Double-click `Scripts\Package-Windows.bat`. It finds UE 5.7 through the Epic Launcher; if it can't, set the `UE_ROOT` environment variable to the engine folder.
+3. When it finishes, share `Packaged\EscapeTheDungeon-Windows.zip`. The first build takes 20–40 minutes, and later builds are faster.
+
+The menu and the three levels to cook are listed in `Config/DefaultGame.ini` (`MapsToCook`). If you add a level, add it there, or the packaged game can't open it.
+
+## Running in the editor
 1. Install Visual Studio with "Game development with C++" (you can import `.vsconfig` in the Visual Studio Installer).
 2. Open `EscapeTheDungeon.uproject` with UE 5.7.4. Click Yes when it asks to rebuild modules.
 3. Open `Content/UI/L_MainMenu` and press Play.
