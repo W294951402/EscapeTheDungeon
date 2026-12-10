@@ -16,3 +16,12 @@ Content/Developers/
 # Generated build-order logs can contain local source paths
 *.log
 Build/Windows/FileOpenOrder/
+
+# Packaged game output (Scripts/Package-Windows.bat)
+Packaged/
+
+# Local AI assistant settings and notes
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
